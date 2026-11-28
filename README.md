@@ -7,6 +7,10 @@
 | [`software/`](software/) | `S-Y` 固件工程，包含双核入口、任务调度、图像处理、转向与速度控制、外设驱动及调试代码。 |
 | [`hardware/`](hardware/) | 原理图、PCB 和器件库所在的嘉立创 EDA 专业版工程，另附早期工程备份。 |
 
+## 演示视频
+
+https://github.com/user-attachments/assets/017ea3d3-8d7c-4aaf-8065-01831757cc45
+
 ## 固件
 
 1. 安装 [AURIX Development Studio](https://www.infineon.com/design-resources/platforms/aurix-software-tools/aurix-tools/aurix-development-studio)。原工程使用 ADS 1.10.2 和 TASKING 工具链。
