@@ -23,6 +23,12 @@ https://github.com/user-attachments/assets/017ea3d3-8d7c-4aaf-8065-01831757cc45
 
 在嘉立创 EDA 专业版开始页选择 **导入嘉立创 EDA（专业版）**，导入 [2026-07-12 17:37 源工程](hardware/21届疯狂电路组_2026-07-12-17-37.epro2)。该备份的编辑器版本为 `3.2.149.88089769`，工程包含 TC264 BTB 核心板、主驱一体板、调试板、电调和转接口等设计。早期快照位于 [`hardware/backups/`](hardware/backups/)。[嘉立创 EDA 导入文档](https://prodocs.lceda.cn/cn/import-export/import-lceda-pro/)
 
+### 主驱一体三合一硬件
+
+| PCB 布局 | 3D 预览 |
+| --- | --- |
+| [![主驱一体三合一硬件的 PCB 布局](hardware/images/main-drive-pcb-layout.png)](hardware/images/main-drive-pcb-layout.png) | [![主驱一体三合一硬件的 3D 预览](hardware/images/main-drive-pcb-3d.png)](hardware/images/main-drive-pcb-3d.png) |
+
 ## 许可证
 
 - 本项目有权授权的固件源码采用 [GPL-3.0-or-later](software/LICENSE)。逐飞科技和英飞凌文件保留原有声明，详见[软件许可证说明](software/NOTICE.md)。
