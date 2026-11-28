@@ -1,0 +1,16 @@
+# AURIX Development Studio build and workspace files
+/software/Debug/
+/software/Release/
+/software/External GCC - Debug/
+/software/External GCC - Release/
+/software/.ads/
+.metadata/
+*.elf
+*.hex
+*.map
+*.o
+*.src
+*.d
+
+# Locally installed vendor dependency
+/software/libraries/zf_device/zf_device_config.a

@@ -1,0 +1,13 @@
+# ADS 编译产物
+Debug/
+
+# ADS 工作区元数据
+.ads/
+
+# 编译中间文件
+*.d
+*.o
+*.src
+*.elf
+*.hex
+*.map
